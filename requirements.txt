@@ -1,7 +1,7 @@
 streamlit
 folium
 pandas
-numpy
+numpy==1.26.4
 scikit-learn
 scikit-learn-extra
 scipy
